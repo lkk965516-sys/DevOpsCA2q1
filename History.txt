@@ -1,0 +1,554 @@
+    1  cd ..
+    2  mkdir week2tags
+    3  cd week2tags
+    4  git clone git@github.com:lkk965516-sys/devopsWeek1.git .
+    5  git fetch --tags
+    6  git checkout -b tag-branch v1
+    7  nano hellow.py
+    8  git add .
+    9  git commit "week1 tag test commit"
+   10  git commit -tag-test
+   11  git commit -m "tag test week2 in week1"
+   12  git push origin tag-branch
+   13  https://downloads.mongodb.com/compass/mongosh-2.12.0-x64.msi
+   14  mongosh "mongodb+srv://cluster0.v9cnruk.mongodb.net/" --apiVersion 1 --username lkk965516_db_user
+   15  https://downloads.mongodb.com/compass/mongodb-mongosh_2.12.0_amd64.deb
+   16  vi mongodbshell.sh
+   17  bash ./*.sh
+   18  mongosh "mongodb+srv://cluster0.v9cnruk.mongodb.net/" --apiVersion 1 --username lkk965516_db_user
+   19  mongodb+srv://<credentials>@cluster0.v9cnruk.mongodb.net/?appName=mongosh+2.12.0
+   20  mongosh "mongodb+srv://cluster0.v9cnruk.mongodb.net/" --apiVersion 1 --username lkk965516_db_user
+   21  https://downloads.mongodb.com/compass/mongodb-mongosh_2.12.0_amd64.deb
+   22  sudo https://downloads.mongodb.com/compass/mongodb-mongosh_2.12.0_amd64.deb
+   23  | 
+   24  bash https://downloads.mongodb.com/compass/mongodb-mongosh_2.12.0_amd64.deb
+   25  | 
+   26  sudo dpkg -i DEB_PACKAGE
+   27  ls
+   28  sudo dpkg -i mongodb-mongosh_1.10.6_amd64.deb
+   29  sudo dpkg -i *.deb
+   30  curl icanhazip.com
+   31  https://downloads.mongodb.com/compass/mongodb-mongosh_2.12.0_amd64.deb
+   32  bash https://downloads.mongodb.com/compass/mongodb-mongosh_2.12.0_amd64.deb
+   33  clr
+   34  mongosh "mongodb+srv://cluster0.v9cnruk.mongodb.net/" --apiVersion 1 --username lkk965516_db_user
+   35  ip config
+   36  ip
+   37  ip address
+   38  mongopkg="mongodb-mongosh_2.12.0_amd64.deb"
+   39  mongodlurl="https://downloads.mongodb.com/compass/$mongopkg"
+   40  echo -e "\nDownloading mongopackage: $mongopkg from:"
+   41  echo -e "$mongodlurl \n"
+   42  curl -o $mongopkg $mongodlurl
+   43  echo -e "\n\nInstalling package: $mongopkg :\n"
+   44  sudo dpkg -i $mongopkg
+   45  ip addr show dev eth0
+   46  curl icanhazip.com
+   47  mongosh "mongodb+srv://cluster0.v9cnruk.mongodb.net/" --apiVersion 1 --username lkk965516_db_user
+   48  db.order.insertOne(
+   49  { "_id": 99999,; "name": { "first": "John", "last": "McCarthy" },; "orderDate": new Date("Sep 04, 2013"),
+   50  ShippingAddress:{ "line1":"Belgard Road", "line2":"Tallaght",
+   51  "city":"Dublin"},
+   52  "lineItems": [
+   53  { "product": "screws",; "qty": 10,; "uom": "kg",; "unitPrice": 10.00 },; { "product": "fuel",; "qty": 30,; "uom": "litres",; "unitPrice":3.00; },; { "product": "tiles",; "qty": 2,; "uom": "pallots",; "unitPrice": 259.00,; "colour": "cream"; }; ]})
+   54  db.order.insertOne(                                                                              
+   55  { "_id": 99999,; "name": { "first": "John", "last": "McCarthy" },; "orderDate": new Date("Sep 04, 2013"),
+   56  ShippingAddress:{ "line1":"Belgard Road", "line2":"Tallaght",
+   57  "city":"Dublin"},
+   58  "lineItems": [
+   59  { "product": "screws",; "qty": 10,; "uom": "kg",; "unitPrice": 10.00 },; { "product": "fuel",; "qty": 30,; "uom": "litres",; "unitPrice":3.00; },; { "product": "tiles",; "qty": 2,; "uom": "pallots",; "unitPrice": 259.00,; "colour": "cream"; }; ]})
+   60  db.inventory.update(
+   61  { "type": "book", item : "journal","price":10},; { $set : { "qty": 10 } }, {; "upsert" : true }; db.inventory.update(
+   62  { "type": "book", item : "journal","price":10},; { $set : { "qty": 10 } }, {; "upsert" : true }; db.inventory.update{; 
+   63  db.inventory.update(
+   64  { "type": "book", item : "journal","price":10},; { $set : { "qty": 10 } }, {; "upsert" : true };  d
+   65  ls
+   66  mkdir week4
+   67  cd week4
+   68  git remote add origin https://github.com/lkk965516-sys/devopsProj.git
+   69  git clone https://github.com/lkk965516-sys/devopsProj.git
+   70  git branch -M main
+   71  git init
+   72  git remote add origin https://github.com/lkk965516-sys/devopsProj.git
+   73  echo "10" >> count2.sh
+   74  count2.sh
+   75  ls
+   76  echo "10" >> count10.sh
+   77  ls
+   78  bash count10.sh
+   79  ls
+   80  bash count10.sh
+   81  ls
+   82  bash "count10.sh"
+   83  nanao count10.sh
+   84  nano count10.sh
+   85  bash count10.sh
+   86  git add count10.sh
+   87  git commit -m "count10.sh push"
+   88  git push
+   89  git push -m
+   90  git push
+   91  git push --set-upstream origin master
+   92  git remote add origin https://github.com/lkk965516-sys/devopsProj.git
+   93  ls
+   94  cd ..
+   95  ls
+   96  cd devops
+   97  ls
+   98  cd ..
+   99  cd week4
+  100  git push -u origin main
+  101  git push -u origin master
+  102  git remote -v
+  103  git auth
+  104  git -auth
+  105  git auth status
+  106  gh auth status
+  107  gh auth login
+  108  git push -u origin master
+  109  git pull
+  110  gh repo view lkk965516-sys/devopsProj
+  111  git auth setup-git
+  112  gh auth steup-git
+  113  gh auth setup-git
+  114  git push -u origin master
+  115  git branch --set-upstream-to=origin/<branch> master
+  116  gh repo view lkk965516-sys/devopsProj --json name,defaultBranchRef
+  117  git status
+  118  git commit -u " "
+  119  git commit -u .
+  120  hit add .
+  121  git add .
+  122  cd..
+  123  cd ..
+  124  mkdir cd week4
+  125  cd week4
+  126  cd devopsproj
+  127  cd devopsProj
+  128  git status
+  129  git pull
+  130  echo "echo "10"" >> count10.sh
+  131  ls
+  132  nano count10.sh
+  133  bash count10.sh
+  134  git add count10.sh
+  135  git commit -u "count10 push"
+  136  git commit -u
+  137  git push
+  138  ls
+  139  cd devops
+  140  ls
+  141  cd week 1
+  142  cd week1
+  143  ls status
+  144  git status
+  145  git checkout main
+  146  git pull origin main
+  147  git checkout -b CR102
+  148  echo 'echo "This is cr102"' > cr102.sh
+  149  ls
+  150  git add cr102.sh
+  151  git rm cr102
+  152  git rm cr102.sh
+  153  git rm cr102.sh-f
+  154  git rm cr102.sh -f
+  155  ls
+  156  echo 'echo "this is cr101"' > cr102.sh
+  157  ls
+  158  rm cr102
+  159  git rm cr102.sh
+  160  git add .
+  161  git rm cr102.sh -f
+  162  echo 'echo "this is cr101"' > cr101.sh
+  163  git add .
+  164  git commit -m "cr101 push"
+  165  git push -u origin CR102
+  166  git push -u origin CR101
+  167  git remote -v
+  168  git branch
+  169  git log --oneline --graph --all
+  170  * 76146f7 Add hello.py to main devop/week1
+  171  git credential-cache exit
+  172  printf "protocol=https\nhost=github.com\n\n" | git credential reject
+  173  git checkout main
+  174  git push origin main
+  175  git config --show-origin --get-all credential.helper
+  176  ls -a ~ | grep -i git-credentials
+  177  env | grep -i -E "github|git_"
+  178  read -s -p "Token: " TOKEN; echo
+  179  git push https://lkk965516-sys:$TOKEN@github.com/lkk965516-sys/devopsweek1.git main
+  180  unset TOKEN
+  181  git config --global credential.helper store
+  182  read -s -p "Token: " TOKEN; echo
+  183  printf "protocol=https\nhost=github.com\nusername=lkk965516-sys\npassword=$TOKEN\n\n" | git credential approve
+  184  unset TOKEN
+  185  git push origin main
+  186  git config --show-origin --get-all credential.helper
+  187  sed 's/:[^@]*@/:****@/' ~/.git-credentials
+  188  rm ~/.git-credentials
+  189  read -s -p "Token: " TOKEN; echo
+  190  echo "https://lkk965516-sys:$TOKEN@github.com" > ~/.git-credentials
+  191  chmod 600 ~/.git-credentials
+  192  unset TOKEN
+  193  git push origin main
+  194  git config --list --show-origin | grep -i -E "url|header|credential"
+  195  git config --global --unset-all credential.https://github.com.helper
+  196  git push origin main
+  197  git checkout -b CR101
+  198  echo 'echo "This is cr101"' > cr101.sh
+  199  git add cr101.sh
+  200  git commit -m "CR101 push"
+  201  git push -u origin CR101
+  202  git checkout main
+  203  git checkout -b CR102
+  204  git checkout CR102
+  205  ls
+  206  git rm cr101.sh
+  207  ls
+  208  echo 'echo "This is cr102"' > cr102.sh
+  209  git add cr102.sh
+  210  git commit -m "CR102 add"
+  211  git push
+  212  git push -u origin CR102
+  213  git branch -r
+  214  git checkout CR101
+  215  git checkout main
+  216  git pull origin main
+  217  git merge CR102
+  218  git push origin main
+  219  git origin --delete CR102
+  220  git push origin --delete CR102
+  221  git branch -r
+  222  ls
+  223  mkdir week3
+  224  ls
+  225  cd week3
+  226  git status
+  227  ssh-keygen -t ed25519 -C "llkk965516@gmail.com"
+  228  cat ~/.ssh/id_ed25519.pub
+  229  ssh-keygen -t ed25519 -C "llkk965516@gmail.com" -f ~/.ssh/id_ed25519_second
+  230  cat ~/.ssh/id_ed25519_second.pub
+  231  Host github-second
+  232  	HostName github.com
+  233  	User git
+  234  	IdentityFile ~/.ssh/id_ed25519_second
+  235  	IdentitiesOnly yes
+  236  mkdir -p ~/.ssh
+  237  printf 'Host github-second\n\tHostName github.com\n\tUser git\n\tIdentityFile ~/.ssh/id_ed25519_second\n\tIdentitiesOnly yes\n' >> ~/.ssh/config
+  238  chmod 600 ~/.ssh/config
+  239  ssh -T git@github-second
+  240  git clone git@github-second:iggybe/devopsWeek1.git
+  241  ls
+  242  ssh -T git@github-second
+  243  cd ..
+  244  ls
+  245  cd devops
+  246  ls
+  247  cd ..
+  248  rm devops
+  249  rmdir devops
+  250  cd devops
+  251  rm .
+  252  cd
+  253  cd..
+  254  cd ..
+  255  ls
+  256  cd lkk965516
+  257  mkdir devop
+  258  cd devop
+  259  git config --global user.name "lkk965516-sys"
+  260  git config --global user.email "lkk965516@gmail.com"
+  261  git clone https://github.com/<your-username>/devopsProj.git
+  262  git clone https://github.com/lkk965516-sys/devopsProj.git
+  263  ls
+  264  cd devopsProj
+  265  echo 'echo 1' >> count1.sh
+  266  echo './count2.sh' >> count1.sh
+  267  echo 'echo 2' >> count2.sh
+  268  echo './count3.sh' >> count2.sh
+  269  echo 'echo 3' >> count3.sh
+  270  echo './count4.sh' >> count3.sh
+  271  ls
+  272  echo 'echo 4' >> count4.sh
+  273  echo './count5.sh' >> count4.sh
+  274  echo 'echo 5' >> count5.sh
+  275  echo './count6.sh' >> count5.sh
+  276  echo 'echo 6' >> count6.sh
+  277  echo './count7.sh' >> count6.sh
+  278  echo 'echo 7' >> count7.sh
+  279  echo './count8.sh' >> count7.sh
+  280  echo 'echo 8' >> count8.sh
+  281  echo './count9.sh' >> count8.sh
+  282  echo 'echo 9' >> count9.sh
+  283  echo './count10.sh' >> count9.sh
+  284  echo 'echo 10' >> count10.sh
+  285  ./count1.sh
+  286  chmod +x count*.sh
+  287  ./count1.sh
+  288  git add .
+  289  git commit -m "Add Scripts"
+  290  git push
+  291  echo '#!/bin/bash' > count10.sh
+  292  echo 'echo TEN' >> count10.sh
+  293  ./count1.sh
+  294  git add count10.sh
+  295  git commit -m"bug fix count10"
+  296  git commit -m"bug fix #12 count10"
+  297  git add count10.sh
+  298  git commit -m"bug fix #12 count10"
+  299  git commit --amend -m "Fixes #12 bug fix count10"
+  300  git push origin main
+  301  ls ~/.ssh/*.pub
+  302  cat ~/.ssh/id_ed25519.pub
+  303  ssh -T git@github.com
+  304  cat ~/.ssh/id_ed25519.pub
+  305  ls ~/.ssh/*.pub
+  306  ssh-keygen -t ed25519 -C "lkk965516@gmail.com 2"
+  307  ls ~/.ssh/*.pub
+  308  cat ~/.ssh/id_ed25519_second.pub
+  309  ssh-keygen -t ed25519 -C "lkk965516@gmail.com 2"
+  310  ls ~/.ssh/*.pup
+  311  cat ~/.ssh/id_ed25519_third.pup
+  312  ssh-keygen -t ed25519 -C "lkk965516@gmail.com"
+  313  cat ~/.ssh/id_ed25519_third.pub
+  314  ls
+  315  vi lab4.txt
+  316  ls
+  317  echo lab4.txt
+  318  cat lab4.txt
+  319  mongosh "mongodb+srv://cluster0.zlibqa3.mongodb.net/" --apiVersion 1 --username lkk965516_db_user
+  320  curl icanhazip.com
+  321  mongosh "mongodb+srv://cluster0.zlibqa3.mongodb.net/" --apiVersion 1 --username lkk965516_db_user
+  322  curl icanhazip.com
+  323  mongosh "mongodb+srv://cluster0.zlibqa3.mongodb.net/" --apiVersion 1 --username lkk965516_db_user
+  324  ls
+  325  mkdir CA
+  326  cd CA
+  327  echo "# X00228628" >> README.md
+  328  git init
+  329  git add README.md
+  330  git commit -m "first commit"
+  331  git branch -M main
+  332  git remote add origin git@github.com:pearse1104/X00228628.git
+  333  git push -u origin main
+  334  ls
+  335  git add .
+  336  git commit -m "test push for CA"
+  337  mkdir 22
+  338  git add .
+  339  git commit -m "test push for CA"
+  340  echo "hello" >> hello.txt
+  341  ls
+  342  git add .
+  343  git commit -m "test pess CA"
+  344  git push
+  345  dir
+  346  ls
+  347  git status
+  348  dor devops
+  349  ls
+  350  cd devops
+  351  ls
+  352  git status
+  353  cd .
+  354  cd ..
+  355  cd devop
+  356  ls
+  357  cd devopsProj
+  358  ls
+  359  cd ..
+  360  ls
+  361  cd CA
+  362  ls
+  363  git status
+  364  git help
+  365  ls
+  366  22
+  367  cd
+  368  dir
+  369  cd CA
+  370  dir
+  371  cd 22
+  372  ls
+  373  cd ..
+  374  rmv 22
+  375  delete 22
+  376  del 2
+  377  rmvdir 22
+  378  rm 22
+  379  rmdir 22
+  380  ls
+  381  git pull
+  382  git add filename
+  383  git commit -m "wdfawfd"
+  384  ls..
+  385  ls
+  386  cd CA
+  387  git status
+  388  git clone
+  389  git pull
+  390  ls
+  391  cd ..
+  392  mkdir CA2
+  393  cd CA2
+  394  git clone pearse1104/CA-1-SOFTWARE
+  395  git clone --h
+  396  git clone pearse1104/CA-1-SOFTWARE
+  397  git clone pearse1104/CA1-SOFTWARE
+  398  git clone -h
+  399  git setup
+  400  git --help
+  401  git init pearse1103/CA-1SOFTWARE
+  402  git clone pearse/1104/CA-1-SOFTWARE
+  403  git clone pearse/1104/CA1-SOFTWARE
+  404  git clone pearse1104/CA1-SOFTWARE
+  405  git clone -h
+  406  git clone pearse1104/CA1-MONDAY
+  407  git clone https://github.com/pearse1104/CA1-SOFTWARE
+  408  ls
+  409  bash user-setup.sh
+  410  ls
+  411  cd pearse1103
+  412  ls
+  413  CA-1SOFTWARE
+  414  cd CA-1SOFTWARE
+  415  ls
+  416  cd.
+  417  cd ..
+  418  ls
+  419  cd ..
+  420  ls
+  421  cd CA-1SOFTWARE
+  422  cd CA1-SOFTWARE
+  423  ls
+  424  bash user-setup.sh
+  425  git status
+  426  git add .
+  427  git commit "comment"
+  428  git commit .
+  429  git push
+  430  git remote add origin https://github.com/lkk965516-sys/devopsCA1sw.git
+  431  git branch -M main
+  432  git push -u origin main
+  433  ls
+  434  mv user.txt .
+  435  mv user.txt ..
+  436  l
+  437  mv user-setup.sh ..
+  438  cd ..
+  439  ls
+  440  mkdir CA3
+  441  ls
+  442  mv user-setup.sh CA3
+  443  mv user.txt CA3
+  444  cd CA3
+  445  echo "# devopsCA1sw" >> README.md
+  446  git init
+  447  git add README.md
+  448  git commit -m "first commit"
+  449  git branch -M main
+  450  git remote add origin https://github.com/lkk965516-sys/devopsCA1sw.git
+  451  git push -u origin main
+  452  ls
+  453  git add .
+  454  git commit
+  455  git commit "comment"
+  456  git commit -u "comment"
+  457  git commit
+  458  git push
+  459  git commit -h
+  460  git add .
+  461  git commit -u "d"
+  462  git commit .
+  463  git push
+  464  ls
+  465  copy user* ..
+  466  mv user* ..
+  467  ls
+  468  cd..
+  469  cd ..
+  470  ls
+  471  mv user* ..
+  472  ls
+  473  cd..
+  474  cd ..
+  475  ls
+  476  mv user* CA
+  477  cd CA
+  478  ls
+  479  git add .
+  480  git commit .
+  481  git push
+  482  git checkout -h
+  483  git checkout -b myCA1branch
+  484  nano user.txt
+  485  git add .
+  486  git commit
+  487  git push
+  488  git push -h
+  489  git -u push
+  490  git push
+  491  git push --set-upstream origin myCA1branch
+  492  git checkout master
+  493  git push
+  494  git checkout main
+  495  git merge myCA1branch
+  496  git push
+  497  history > history.txt
+  498  git add .
+  499  git commit
+  500  git push
+  501  cd
+  502  ls
+  503  mkdir CADO2
+  504  ls
+  505  cd CADO"
+  506  cd CADO2
+  507  ls
+  508  git clone https://github.com/pearse1104/devopsCA2q1
+  509  ls
+  510  cd devopsCA2q1
+  511  ls
+  512  cd..
+  513  cd ..
+  514  mkdir CAD02_2
+  515  cd CAD02_2
+  516  git clone https://github.com/lkk965516-sys/DevOpsCA2q1
+  517  cd ..
+  518  ls
+  519  cd CADO2
+  520  ls
+  521  mvdir devopsCA2q1 ..
+  522  mv devopsCA2q1 ..
+  523  ls
+  524  cd..
+  525  ls
+  526  cd ..
+  527  ls
+  528  mv devopsCA2q1 CAD02_2
+  529  ls
+  530  cd CAD02_2
+  531  ls
+  532  cd devopsCA2q1
+  533  mv * ..
+  534  ls
+  535  cd..
+  536  ls
+  537  cd ..
+  538  ls
+  539  del DevOpsCA2q1
+  540  rm DevOpsCA2q1
+  541  rmdir DevOpsCA2q1
+  542  ls
+  543  mv index.html DevOpsCA2q1
+  544  mv cicd.yml DevOpsCA2q1
+  545  ls
+  546  cd DevOpsCA2q1
+  547  ls
+  548  git status
+  549  git add .
+  550  git commit -m "psh one"
+  551  git push
+  552  whoami > Me.txt
+  553  ls
+  554  history > History.txt
